@@ -1,0 +1,140 @@
+:root {
+    --primary-color: #2563eb;
+    --dark-color: #1e293b;
+    --light-bg: #f8fafc;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-bg);
+    margin: 0;
+    padding: 0;
+    color: #334155;
+}
+
+.navbar {
+    background: var(--dark-color);
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    background-color: white;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.cta-button {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+    display: inline-block;
+    transition: background 0.3s ease;
+    margin-top: 20px;
+}
+
+.cta-button:hover {
+    background-color: #1d4ed8;
+}
+
+.rodape {
+    text-align: center;
+    padding: 40px;
+    background: #e2e8f0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Caixa contiçao da imagem */
+.placeholder-img {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f1f5f9;
+    border: 2px dashed #cbd5e1;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+}
+
+/* Regra principal para travar o tamanho das imagens */
+.placeholder-img img {
+    max-width: 100%;    /* Garante que a imagem não ultrapasse a largura do container */
+    max-height: 280px;  /* Limita a altura máxima para não ficarem gigantes */
+    height: auto;       /* Mantém a proporção correta da imagem */
+    display: block;
+    border-radius: 4px;
+}
+
+
+.theme-btn {
+   background: transparent;
+   border: 1px;
+   border: 1px solid rgba (255, 255, 255, 0.4);
+   color: white;
+   padding: 6px 12px;
+   border-radius: 6px;
+   cursor: pointer;
+   font-size: 14px;
+   transition: all 0.3s ease;
+ }
+
+.theme-btn:hover {
+background: rgba(255, 255, 255, 0.1);
+}
+
+/* Estado de Tema Escuro Aplicado ao Body */
+body.dark-mode {
+background-color: #0f172a; /* Fundo geral bem escuro */
+color: #f1f5f9;
+/* Texto claro */
+}
+
+/* Inversão de cores dos cards e seções no modo escuro */
+body.dark-mode .hero,
+body.dark-mode .card {
+background-color: #1e293b;
+border-color: #334155;
+color: #f1f5f9;
+}
+
+body.dark-mode .placeholder-img {
+background: #0f172a;
+border-color: #475569;
+}
