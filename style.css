@@ -138,3 +138,93 @@ body.dark-mode .placeholder-img {
 background: #0f172a;
 border-color: #475569;
 }
+
+
+
+/* ==========================================
+   AULA 2: estilos do modal e do formulário
+   ========================================== */
+
+/* Estado "fechado": opacity 0 + visibility hidden.
+   Usamos as duas propriedades juntas porque:
+   - opacity sozinha ainda deixa o elemento clicável
+   - visibility sozinha não anima suavemente
+   A transition faz o fade acontecer nas duas. */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+/* Classe controlada 100% pelo JS: quando o JS adiciona
+   "active" ao #download-modal, este bloco assume. */
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+    position: relative;
+    text-align: left;
+}
+
+body.dark-mode .modal-content {
+    background: #1e293b;
+    color: #f1f5f9;
+    border: 1px solid #334155;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #64748b;
+    transition: color 0.2s;
+}
+
+.modal-close:hover {
+    color: #ef4444;
+}
+
+.modal-content input[type="email"] {
+    width: 100%;
+    padding: 10px 14px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+body.dark-mode .modal-content input[type="email"] {
+    background: #0f172a;
+    border-color: #475569;
+    color: white;
+}
+
+.feedback-msg {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    
+}
